@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Josh Herreman</title>
+<meta name="description" content="Josh Herreman — Business development, trade show &amp; experiential strategy, and self-built AI tooling." />
+<style>
+  :root {
+    --bg: #ffffff;
+    --bg-alt: #f6f5f3;
+    --text: #1a1a1a;
+    --text-muted: #5a5a5a;
+    --accent: #b5442e;
+    --border: #e4e1db;
+    --card-bg: #ffffff;
+    --max-width: 780px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #15151a;
+      --bg-alt: #1c1c22;
+      --text: #ececec;
+      --text-muted: #a3a3a3;
+      --accent: #e07856;
+      --border: #303038;
+      --card-bg: #1c1c22;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  header.hero {
+    padding: 64px 0 40px;
+    border-bottom: 1px solid var(--border);
+  }
+  header.hero h1 {
+    margin: 0 0 6px;
+    font-size: 2.1rem;
+    letter-spacing: -0.02em;
+  }
+  header.hero p.tagline {
+    margin: 0 0 20px;
+    font-size: 1.05rem;
+    color: var(--text-muted);
+  }
+  .contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 0.95rem;
+  }
+  .contact-links a {
+    color: var(--accent);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+  }
+  .contact-links a:hover { border-bottom-color: var(--accent); }
+  nav.toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
+    position: sticky;
+    top: 0;
+    background: var(--bg);
+    z-index: 10;
+  }
+  nav.toc a {
+    color: var(--text-muted);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-size: 0.78rem;
+  }
+  nav.toc a:hover { color: var(--accent); }
+  section { padding: 40px 0; border-bottom: 1px solid var(--border); }
+  section:last-of-type { border-bottom: none; }
+  section h2 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin: 0 0 20px;
+  }
+  .summary { font-size: 1.02rem; }
+  .role { margin-bottom: 28px; }
+  .role:last-child { margin-bottom: 0; }
+  .role-head {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    margin-bottom: 4px;
+  }
+  .role-head h3 { margin: 0; font-size: 1.05rem; }
+  .role-head .dates { color: var(--text-muted); font-size: 0.88rem; white-space: nowrap; }
+  .role .org { color: var(--text-muted); font-size: 0.92rem; margin: 0 0 8px; }
+  .role ul { margin: 0; padding-left: 20px; }
+  .role li { margin-bottom: 6px; }
+  .skills-group { margin-bottom: 14px; }
+  .skills-group:last-child { margin-bottom: 0; }
+  .skills-group .label { font-weight: 600; font-size: 0.9rem; }
+  .skills-group .items { color: var(--text-muted); font-size: 0.92rem; }
+  .projects-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  @media (min-width: 620px) {
+    .projects-grid { grid-template-columns: 1fr 1fr; }
+  }
+  .project-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .project-card h3 { margin: 0; font-size: 1rem; }
+  .project-card .stack {
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent);
+  }
+  .project-card p { margin: 0; font-size: 0.92rem; color: var(--text-muted); flex-grow: 1; }
+  .project-card a.repo-link {
+    font-size: 0.88rem;
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .project-card a.repo-link:hover { text-decoration: underline; }
+  .interests p { color: var(--text-muted); }
+  footer {
+    padding: 32px 0 60px;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="hero">
+    <h1>Josh Herreman</h1>
+    <p class="tagline">Business development &amp; trade show strategy, with a self-built AI and automation practice on the side.</p>
+    <div class="contact-links">
+      <a href="mailto:josh.herreman@pm.me">josh.herreman@pm.me</a>
+      <a href="https://www.linkedin.com/in/jherreman" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/Smallfries424" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </header>
+
+  <nav class="toc">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+  </nav>
+
+  <section id="about">
+    <h2>About</h2>
+    <p class="summary">
+      Business development and territory sales professional with seven years of full-cycle B2B
+      experience across CPG territory management, B2B inside sales, event sales, and new-business
+      development. I build my own pipeline through outbound prospecting, cold calling, cold email,
+      networking, and referral development, run discovery to uncover what a buyer actually needs,
+      and carry deals through customized proposals, negotiation, and close. I've owned a
+      territory-based plan against a budget over $100,000, grown volume, market share, and
+      distribution every year, and been named Sales Representative of the Year for the district.
+      I sell complex, technical products to non-technical buyers, and I build my own AI tooling to
+      make the prospecting faster &mdash; sales and events have been the constant across every role:
+      getting people in the room, building connection, and making something happen.
+    </p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="role">
+      <div class="role-head">
+        <h3>Business Development Manager</h3>
+        <span class="dates">Mar 2026 &ndash; Present</span>
+      </div>
+      <p class="org">Pro-X Event Inc. &middot; Toronto, Ontario</p>
+      <ul>
+        <li>Run full-cycle new-business development end to end: build the pipeline myself through outbound prospecting, cold calling, cold outreach, and networking at trade shows and industry conferences into net-new manufacturing, IoT, and AI accounts, with no inbound hand-off.</li>
+        <li>Own each opportunity from first contact through discovery, customized proposals and quotes, objection handling, and negotiation to close, then stay on the account for referrals and repeat work.</li>
+        <li>Sell a complex, engineered, made-to-spec product (design, manufacturing, install, teardown) to non-technical buyers, translating technical detail into a business case a marketing director or executive can act on.</li>
+        <li>Built an Apollo and Claude prospecting system that scores accounts against our ICP and cut list building and account research from weeks to hours, then rolled it out to the sales team.</li>
+        <li>Keep Salesforce accurate for pipeline reporting and forecasting, and partner with design, production, and install teams so every proposal reflects what the shop can deliver on time and on budget.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head">
+        <h3>Event Sales and Coordination Manager</h3>
+        <span class="dates">Sep 2025 &ndash; Feb 2026</span>
+      </div>
+      <p class="org">CanGOLF and Finchy's Bar &amp; Grill &middot; Canmore, Alberta &middot; formerly Bar Supervisor and Events Execution Team, Nov 2023 &ndash; Sep 2025</p>
+      <ul>
+        <li>Ran the full B2B sales cycle for corporate events, weddings, and AGMs against monthly revenue targets: prospecting and first conversation, venue presentations and walkthroughs, customized proposals, contract negotiation, and post-event follow-up.</li>
+        <li>Prospected at wedding and event trade shows for networking and referral development, turning those conversations into booked new business.</li>
+        <li>Built standardized event-order templates and quoting best practices that cut planning time 25%, and clearer client-communication processes that reduced revision cycles 20%.</li>
+        <li>As Bar Supervisor beforehand, managed event-night operations and built the staff training that held service consistent through heavy turnover.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head">
+        <h3>Youth Mountain Bike Program Manager</h3>
+        <span class="dates">Jul 2024 &ndash; Sep 2025</span>
+      </div>
+      <p class="org">Rundle Mountain Cycling Club &middot; Canmore, Alberta</p>
+      <ul>
+        <li>Hired, scheduled, trained, and mentored a team of 25 coaches across the Spring and Summer programs, and ran the program's payroll and budget.</li>
+        <li>Built the coaching curriculum and instruction standards for youth riders ages 5&ndash;15, keeping delivery consistent through staff turnover.</li>
+        <li>Built a custom coaching platform on the club website (lesson planning, resources, emergency procedures), teaching myself HTML, CSS, and JavaScript with Claude, Cursor, and VS Code.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head">
+        <h3>Inside Sales and Customer Service Representative</h3>
+        <span class="dates">Jan 2022 &ndash; Feb 2023</span>
+      </div>
+      <p class="org">Mica Sport Canada (distributor of Scott Sports) &middot; Bracebridge, Ontario</p>
+      <ul>
+        <li>B2B inside sales and account support across a national dealer network as the Canadian distributor for Scott Sports: first point of contact for 15+ dealers a day on product, orders, quotations, and warranty.</li>
+        <li>Identified cross-sell and upsell opportunities across existing dealer accounts and supported sales agents with product knowledge to move inventory nationally.</li>
+        <li>Contributed to sales analysis, forecasting, and purchasing, and supported trade show prep, setup, and execution.</li>
+      </ul>
+    </div>
+
+    <div class="role">
+      <div class="role-head">
+        <h3>Territory Manager</h3>
+        <span class="dates">Apr 2019 &ndash; Jan 2022</span>
+      </div>
+      <p class="org">Labatt Breweries of Canada &middot; Sudbury, Ontario</p>
+      <ul>
+        <li><strong>Sales Representative of the Year, Ontario North District (2022).</strong></li>
+        <li>Owned a territory-based business plan against a budget over $100,000 for three consecutive years, growing volume, market share, and distribution every year while identifying and closing new business.</li>
+        <li>Sold and stewarded a portfolio of 30+ brands, executed monthly key-account promotions, and consulted with store managers on product placement.</li>
+        <li>Delivered bi-weekly sales training for the Northern Ontario district and mentored new reps.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-group">
+      <div class="label">Business development</div>
+      <div class="items">Net-new and new-logo acquisition, outbound prospecting, cold calling, cold email, networking and referral development, trade show and conference lead generation, strategic account targeting, territory and account-based planning.</div>
+    </div>
+    <div class="skills-group">
+      <div class="label">Sales cycle</div>
+      <div class="items">Discovery and needs analysis, consultative and solution selling, customized proposals and quotes, objection handling, contract negotiation, closing, account retention and growth.</div>
+    </div>
+    <div class="skills-group">
+      <div class="label">Sales operations and tools</div>
+      <div class="items">Salesforce and CRM hygiene, pipeline reporting and forecasting, LinkedIn Sales Navigator, Apollo, ZoomInfo, Power BI, Excel, Microsoft Office.</div>
+    </div>
+    <div class="skills-group">
+      <div class="label">AI and technical</div>
+      <div class="items">Built and documented an Apollo and Claude pipeline for account scoring, research, and outreach prep. Work directly against the Anthropic API, MCP (Model Context Protocol) servers, and command-line tooling to build my own automation. Self-taught HTML, CSS, and JavaScript. Hobbyist embedded electronics on RP2040.</div>
+    </div>
+    <div class="skills-group">
+      <div class="label">Leadership</div>
+      <div class="items">Hired, trained, scheduled, and coached a 25-person team with payroll and budget responsibility; district-level sales training; mentoring new reps.</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <span class="stack">Python &middot; CLI</span>
+        <h3>sales-prospector</h3>
+        <p>B2B contact-sourcing pipeline: qualifies accounts against a scoring rubric, sources contacts, and enriches emails via Apollo, with an approval gate and entity-mismatch checks. Cut list-building and account research from weeks to hours; in production use at Pro-X.</p>
+        <a class="repo-link" href="https://github.com/Smallfries424/sales-prospector" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </div>
+      <div class="project-card">
+        <span class="stack">Python &middot; Streamlit</span>
+        <h3>camera-advisor</h3>
+        <p>Streamlit app that reads a phone photo through the Claude vision API and recommends exact camera settings for a Canon Rebel XTi.</p>
+        <a class="repo-link" href="https://github.com/Smallfries424/camera-advisor" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </div>
+      <div class="project-card">
+        <span class="stack">Next.js &middot; Supabase</span>
+        <h3>tiff-triage</h3>
+        <p>Sorts the TIFF 2026 lineup to your taste by asking about fifteen films you've already seen.</p>
+        <a class="repo-link" href="https://tiff-triage.vercel.app" target="_blank" rel="noopener">Live demo &rarr;</a>
+        <a class="repo-link" href="https://github.com/Smallfries424/tiff-triage" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p>Honours Bachelor of Commerce, Specialization in Marketing &mdash; University of Ottawa</p>
+  </section>
+
+  <section class="interests">
+    <h2>Interests</h2>
+    <p>B2B technology and SaaS sales, and how sales teams are adopting AI for prospecting and account research. Structured sales methodologies (MEDDIC, MEDDPICC, SPICED). Embedded electronics and automation &mdash; a current RP2040 build using a soil-moisture sensor to drive closed-loop pump control.</p>
+  </section>
+
+  <footer>
+    <p>Josh Herreman &middot; <a href="mailto:josh.herreman@pm.me">josh.herreman@pm.me</a> &middot; <a href="https://www.linkedin.com/in/jherreman" target="_blank" rel="noopener">LinkedIn</a> &middot; <a href="https://github.com/Smallfries424" target="_blank" rel="noopener">GitHub</a></p>
+  </footer>
+</div>
+
+</body>
+</html>
